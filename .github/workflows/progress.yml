@@ -1,0 +1,30 @@
+name: Progress check
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  progress:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install
+        run: |
+          pip install -r agent/requirements.txt
+          cd api && npm install
+      - name: Tests and progress
+        run: python tools/check_progress.py
+      - name: Show progress on the run page
+        if: always()
+        run: cat PROGRESS.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Fail if tests fail
+        run: |
+          cd agent && python -m pytest -q
+          cd ../api && npm test
