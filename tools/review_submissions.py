@@ -99,17 +99,31 @@ def main():
     out.mkdir(exist_ok=True)
     rows = []
     zips = sorted(src.rglob("*.zip"))
-    print(f"Found {len(zips)} zip(s) in {src}\n")
-    for z in zips:
-        # learner folders (e.g. SharePoint 'Anant Srivastava/day2.zip') give the name; else the zip name
-        name = re.sub(r"[^A-Za-z0-9_-]+", "_", z.stem if z.parent == src else f"{z.parent.name}_{z.stem}")
+    # Learners may also have uploaded plain folders: any folder holding agent/app.py + api/server.js
+    folders = sorted({p.parent.parent for p in src.rglob("app.py")
+                      if p.parent.name == "agent" and (p.parent.parent / "api" / "server.js").exists()
+                      and "node_modules" not in p.parts})
+    print(f"Found {len(zips)} zip(s) and {len(folders)} unzipped project folder(s) in {src}\n")
+    items = [(z, True) for z in zips] + [(f, False) for f in folders]
+    for z, is_zip in items:
+        if is_zip:
+            # learner folders (e.g. SharePoint 'Anant Srivastava/day2.zip') give the name; else the zip name
+            raw = z.stem if z.parent == src else f"{z.parent.name}_{z.stem}"
+        else:
+            rel = z.relative_to(src).parts
+            raw = rel[0] if rel else z.name
+        name = re.sub(r"[^A-Za-z0-9_-]+", "_", raw)
         dest = out / name
         shutil.rmtree(dest, ignore_errors=True)
         dest.mkdir(parents=True)
         row = {"learner": name, "score /20": 0, "band": "", "threshold": "", "router": "", "decision note": "",
                **{f"check {i}": "" for i in range(1, 11)}, "flags": ""}
         try:
-            safe_extract(z, dest)
+            if is_zip:
+                safe_extract(z, dest)
+            else:
+                shutil.copytree(z, dest / z.name, dirs_exist_ok=True,
+                                ignore=shutil.ignore_patterns("node_modules", ".venv", "venv", ".git", "__pycache__"))
             repo = find_repo(dest)
             if not repo:
                 row["flags"] = "repo not found in zip (agent/app.py + api/server.js missing)"
