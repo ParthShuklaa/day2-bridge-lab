@@ -118,7 +118,7 @@ Read last evening's `reports/dayN.md` and fix each open weak-area issue with a c
 python tools/check_progress.py --day N
 ```
 
-**By 5:00 pm**
+**By 5:00 pm**: add today's section to `progress/DAILY_LOG.md` (score, what you did, blockers), then:
 ```
 git add -A
 git commit -m "Day N: <what you did>"
