@@ -55,21 +55,21 @@ The 4 endpoints never change. What grows each day is what happens **inside** `PO
 
 ## 4. The 11 projects: one pattern, 3 read tools + 1 risky action
 
-| Project id | Project | Roles (analyst / manager) | Router labels | Read tools | Risky action (needs approval) |
-|---|---|---|---|---|---|
-| `invoice-compliance` | Invoice Compliance Agent | Finance analyst / Finance manager | invoice_check, contract_question | search_contracts, get_invoice, compare_terms | `create_exception_ticket` |
-| `audit-evidence` | Audit Evidence Assistant | Audit associate / Audit manager | control_testing, evidence_request | search_evidence, get_control, compare_evidence | `mark_control_tested` |
-| `expense-policy` | Expense Policy Checker | Expense reviewer / Expense approver | claim_review, policy_question | search_policy, get_claim, check_limits | `decide_claim` |
-| `vendor-onboarding` | Vendor Onboarding Agent | Procurement analyst / Procurement manager | kyc_check, onboarding_status | search_vendor_docs, get_vendor, screen_sanctions | `activate_vendor` |
-| `it-service-desk` | IT Service Desk Triage | Service desk agent / Service desk lead | access_issue, incident | search_kb, get_ticket, check_user | `reset_access` |
-| `contract-clause-risk` | Contract Clause Risk Reviewer | Contract analyst / Legal counsel | clause_review, playbook_question | search_playbook, get_clause, compare_clause | `send_redlines` |
-| `hr-policy-leave` | HR Policy and Leave Assistant | Employee / HR business partner | leave_request, policy_question | search_policy, get_leave_balance, check_calendar | `submit_leave_request` |
-| `cloud-cost` | Cloud Cost Optimisation Agent | FinOps analyst / Cloud platform owner | cost_analysis, resource_action | search_costs, get_resource, find_idle | `change_resource` |
-| `regulatory-tracker` | Regulatory Change Tracker | Compliance analyst / Chief compliance officer | circular_summary, policy_mapping | search_circulars, get_policy, map_impact | `create_policy_task` |
-| `sales-proposal` | Sales Proposal Builder | Sales executive / Sales director | proposal_draft, pricing_question | search_past_wins, get_rate_card, build_quote | `send_proposal` |
-| `incident-postmortem` | Incident Postmortem Agent | Site reliability engineer / Engineering manager | incident_analysis, fix_tracking | search_logs, get_incident, build_timeline | `publish_postmortem` |
+| Learner | Project id | Project | Roles (analyst / manager) | Router labels | Read tools | Risky action (needs approval) |
+|---|---|---|---|---|---|---|
+| L01 (trainer demo) | `invoice-compliance` | Invoice Compliance Agent | Finance analyst / Finance manager | invoice_check, contract_question | search_contracts, get_invoice, compare_terms | `create_exception_ticket` |
+| L02 | `audit-evidence` | Audit Evidence Assistant | Audit associate / Audit manager | control_testing, evidence_request | search_evidence, get_control, compare_evidence | `mark_control_tested` |
+| L03 | `expense-policy` | Expense Policy Checker | Expense reviewer / Expense approver | claim_review, policy_question | search_policy, get_claim, check_limits | `decide_claim` |
+| L04 | `vendor-onboarding` | Vendor Onboarding Agent | Procurement analyst / Procurement manager | kyc_check, onboarding_status | search_vendor_docs, get_vendor, screen_sanctions | `activate_vendor` |
+| L05 | `it-service-desk` | IT Service Desk Triage | Service desk agent / Service desk lead | access_issue, incident | search_kb, get_ticket, check_user | `reset_access` |
+| L06 | `contract-clause-risk` | Contract Clause Risk Reviewer | Contract analyst / Legal counsel | clause_review, playbook_question | search_playbook, get_clause, compare_clause | `send_redlines` |
+| L07 | `hr-policy-leave` | HR Policy and Leave Assistant | Employee / HR business partner | leave_request, policy_question | search_policy, get_leave_balance, check_calendar | `submit_leave_request` |
+| L08 | `cloud-cost` | Cloud Cost Optimisation Agent | FinOps analyst / Cloud platform owner | cost_analysis, resource_action | search_costs, get_resource, find_idle | `change_resource` |
+| L09 (spare) | `regulatory-tracker` | Regulatory Change Tracker | Compliance analyst / Chief compliance officer | circular_summary, policy_mapping | search_circulars, get_policy, map_impact | `create_policy_task` |
+| L10 | `sales-proposal` | Sales Proposal Builder | Sales executive / Sales director | proposal_draft, pricing_question | search_past_wins, get_rate_card, build_quote | `send_proposal` |
+| L11 | `incident-postmortem` | Incident Postmortem Agent | Site reliability engineer / Engineering manager | incident_analysis, fix_tracking | search_logs, get_incident, build_timeline | `publish_postmortem` |
 
-Every project also has the label `other` for off-topic questions, which always fall back to the LLM.
+Your learner ID and project are in the batch chat. Every project also has the label `other` for off-topic questions, which always fall back to the LLM.
 
 ---
 
