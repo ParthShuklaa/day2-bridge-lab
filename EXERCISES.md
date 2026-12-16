@@ -1,9 +1,9 @@
-# Day 2 bridge lab – my answers
+# Day 2 bridge lab – my answers (optional, not scored)
 
 Name: TODO
 Learner ID: TODO
 
-Replace every `TODO` with your answer (one or two lines). The progress check counts how many are done.
+Replace every `TODO` with your answer (one or two lines). These are optional practice; the Day 2 score comes from section 6 of the README.
 
 ## Exercise 1 · Easy, unsure and off-topic
 Which badge did each question get, and which model answered?

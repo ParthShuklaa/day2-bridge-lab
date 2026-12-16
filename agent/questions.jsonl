@@ -1,0 +1,20 @@
+{"id": "Q01", "question": "Invoice INV-2041 bills steel pipes at Rs 1,950 per metre. Is that above the contract rate?", "label": "RATE_ABOVE_CONTRACT", "difficulty": "easy"}
+{"id": "Q02", "question": "INV-9001: the vendor charged Rs 480 per metre for copper wire. What price did we agree?", "label": "RATE_ABOVE_CONTRACT", "difficulty": "easy"}
+{"id": "Q03", "question": "The unit price on INV-6020 looks high compared with the rate card. What should we pay?", "label": "RATE_ABOVE_CONTRACT", "difficulty": "hard"}
+{"id": "Q04", "question": "INV-3310 arrived 46 days after delivery. How long does the vendor have to invoice?", "label": "LATE_INVOICE", "difficulty": "easy"}
+{"id": "Q05", "question": "Invoice INV-4120 was raised 52 days after delivery. Is it late?", "label": "LATE_INVOICE", "difficulty": "easy"}
+{"id": "Q06", "question": "Goods came in March but the bill only reached us in May. Is there a time limit?", "label": "LATE_INVOICE", "difficulty": "hard"}
+{"id": "Q07", "question": "Invoice INV-5120 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED", "difficulty": "easy"}
+{"id": "Q08", "question": "There is a Rs 12,000 transport charge on INV-1203. Who covers transport costs?", "label": "FREIGHT_NOT_ALLOWED", "difficulty": "easy"}
+{"id": "Q09", "question": "INV-7300 has a haulage line for moving the valves to our site. Can we pay it?", "label": "FREIGHT_NOT_ALLOWED", "difficulty": "hard"}
+{"id": "Q10", "question": "INV-7781 has the same PO and amount as INV-7702. What do we do with it?", "label": "DUPLICATE", "difficulty": "easy"}
+{"id": "Q11", "question": "Invoice INV-8810 shows the same PO number and total as last week's invoice. How do we treat it?", "label": "DUPLICATE", "difficulty": "easy"}
+{"id": "Q12", "question": "We received INV-5501 and INV-5502 for one order with identical totals. What is the process?", "label": "DUPLICATE", "difficulty": "hard"}
+{"id": "Q13", "question": "INV-4410 is correct on rate and timing. What are the payment terms?", "label": "OK", "difficulty": "easy"}
+{"id": "Q14", "question": "Everything on INV-8800 checks out. When will it be paid?", "label": "OK", "difficulty": "easy"}
+{"id": "Q15", "question": "Invoice INV-6100 matches the contract. How soon do we settle a valid invoice?", "label": "OK", "difficulty": "hard"}
+{"id": "Q16", "question": "Can you check INV-77 for me?", "label": "OK", "difficulty": "hard"}
+{"id": "Q17", "question": "What is the weather in Mumbai today?", "label": "OFF_TOPIC", "difficulty": "easy"}
+{"id": "Q18", "question": "Book a meeting room for Friday", "label": "OFF_TOPIC", "difficulty": "easy"}
+{"id": "Q19", "question": "Write a LinkedIn post about our team", "label": "OFF_TOPIC", "difficulty": "easy"}
+{"id": "Q20", "question": "Plan a weekend trip to Goa", "label": "OFF_TOPIC", "difficulty": "easy"}

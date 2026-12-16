@@ -1,0 +1,3 @@
+# Router settings. This file IS committed, so your chosen threshold is part of your submission.
+# CHANGE on Day 2 after running compare.py: below this confidence the SLM hands over to the LLM.
+confidence_threshold: 0.75
