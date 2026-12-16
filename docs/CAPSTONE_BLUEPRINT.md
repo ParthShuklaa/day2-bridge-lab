@@ -75,6 +75,13 @@ Every project also has the label `other` for off-topic questions, which always f
 
 ## 5. How to start (Day 2, about 20 minutes)
 
+0. **Get your own copy:** open https://github.com/ParthShuklaa/pwc-capstone-learner → **Use this template → Create a new repository** → owner: your account, name `pwc-<your-learner-id>` (for example `pwc-l07`). Then clone it:
+   ```
+   git clone https://github.com/<your-username>/pwc-<your-learner-id>.git
+   cd pwc-<your-learner-id>
+   git remote add upstream https://github.com/ParthShuklaa/pwc-capstone-learner.git
+   ```
+   Post your repo link in the batch chat.
 1. Read `projects/<your-id>/brief.md` and `project.yaml`.
 2. Copy `.env.example` to `.env` and set `PROJECT=<your-id>`. Keep `MODE=mock` until the trainer says the live endpoints are ready.
 3. Start the 3 terminals:
@@ -100,9 +107,9 @@ Every project also has the label `other` for off-topic questions, which always f
 
 ## 6. Every day
 
-**Morning**
+**Morning** (get the new day's starter code)
 ```
-git fetch origin && git merge origin/dayN        # N = today's day
+git fetch upstream && git merge upstream/dayN    # N = today's day
 ```
 Read last evening's `reports/dayN.md` and fix each open weak-area issue with a commit that says `fixes #<issue number>`.
 
