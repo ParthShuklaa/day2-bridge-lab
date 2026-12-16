@@ -65,7 +65,7 @@ The 4 endpoints never change. What grows each day is what happens **inside** `PO
 | L06 | `contract-clause-risk` | Contract Clause Risk Reviewer | Contract analyst / Legal counsel | clause_review, playbook_question | search_playbook, get_clause, compare_clause | `send_redlines` |
 | L07 | `hr-policy-leave` | HR Policy and Leave Assistant | Employee / HR business partner | leave_request, policy_question | search_policy, get_leave_balance, check_calendar | `submit_leave_request` |
 | L08 | `cloud-cost` | Cloud Cost Optimisation Agent | FinOps analyst / Cloud platform owner | cost_analysis, resource_action | search_costs, get_resource, find_idle | `change_resource` |
-| L09 (spare) | `regulatory-tracker` | Regulatory Change Tracker | Compliance analyst / Chief compliance officer | circular_summary, policy_mapping | search_circulars, get_policy, map_impact | `create_policy_task` |
+| L09 | `regulatory-tracker` | Regulatory Change Tracker | Compliance analyst / Chief compliance officer | circular_summary, policy_mapping | search_circulars, get_policy, map_impact | `create_policy_task` |
 | L10 | `sales-proposal` | Sales Proposal Builder | Sales executive / Sales director | proposal_draft, pricing_question | search_past_wins, get_rate_card, build_quote | `send_proposal` |
 | L11 | `incident-postmortem` | Incident Postmortem Agent | Site reliability engineer / Engineering manager | incident_analysis, fix_tracking | search_logs, get_incident, build_timeline | `publish_postmortem` |
 
