@@ -3,6 +3,8 @@
 > **Day 2 submission repo.** Complete section 6 and push with the tag `day2-submit` by **5:00 pm**.
 > Section 5 shows how to check your progress (score out of 20) before you submit.
 
+> **Starting your capstone?** Read [docs/CAPSTONE_BLUEPRINT.md](docs/CAPSTONE_BLUEPRINT.md): the common blueprint for all 11 capstone projects.
+
 ```
 Browser ──► Express  POST /api/ask ──► Python agent  POST /runs
             (zod validation,            ├─ SLM answers first (label + confidence)
