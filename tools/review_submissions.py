@@ -101,7 +101,8 @@ def main():
     zips = sorted(src.rglob("*.zip"))
     print(f"Found {len(zips)} zip(s) in {src}\n")
     for z in zips:
-        name = z.stem
+        # learner folders (e.g. SharePoint 'Anant Srivastava/day2.zip') give the name; else the zip name
+        name = re.sub(r"[^A-Za-z0-9_-]+", "_", z.stem if z.parent == src else f"{z.parent.name}_{z.stem}")
         dest = out / name
         shutil.rmtree(dest, ignore_errors=True)
         dest.mkdir(parents=True)
