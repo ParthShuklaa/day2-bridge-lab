@@ -75,7 +75,7 @@ Your learner ID and project are in the batch chat. Every project also has the la
 
 ## 5. How to start (Day 2, about 20 minutes)
 
-0. **Get your own copy:** open https://github.com/ParthShuklaa/pwc-capstone-learner → **Use this template → Create a new repository** → owner: your account, name `pwc-<your-learner-id>` (for example `pwc-l07`). Then clone it:
+0. **Get your own copy (Fork, not template):** open https://github.com/ParthShuklaa/pwc-capstone-learner → **Fork** → owner: your account, repository name `pwc-<your-learner-id>` (for example `pwc-l07`) → **Create fork**. A fork keeps the course history, so each morning's `git merge upstream/dayN` works. Then open your fork's **Actions** tab and click **I understand my workflows, go ahead and enable them**. Clone it:
    ```
    git clone https://github.com/<your-username>/pwc-<your-learner-id>.git
    cd pwc-<your-learner-id>
